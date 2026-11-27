@@ -1,5 +1,7 @@
 # 明镜复盘 · DecisionLens AI
 
+> **在线体验地址（公网 Web URL）**：https://decisionlens-ai-six.vercel.app/  
+> **GitHub 源码仓库**：https://github.com/heyingu/decisionlens-ai  
 > **面向 A 股个人与专业投资者的「防后见之明」投资决策复盘与学习工作台**  
 > 同花顺 AI 产品笔试（题目 11：投资决策复盘与学习）完整可运行 Web 产品
 
