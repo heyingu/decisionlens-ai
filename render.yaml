@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: decisionlens-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: FUYAO_API_KEY
+        sync: false
+      - key: IFIND_MCP_TOKEN
+        sync: false
+      - key: DEEPSEEK_BASE_URL
+        value: https://api.deepseek.com
+      - key: DEEPSEEK_MODEL
+        value: deepseek-chat
+      - key: FUYAO_BASE_URL
+        value: https://fuyao.aicubes.cn
+      - key: IFIND_MCP_BASE
+        value: https://api-mcp.51ifind.com:8643/ds-mcp-servers
+      - key: DATABASE_PATH
+        value: /app/data/invest_review.db
