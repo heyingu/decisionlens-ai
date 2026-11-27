@@ -21,7 +21,8 @@ class Settings:
         "IFIND_MCP_BASE", "https://api-mcp.51ifind.com:8643/ds-mcp-servers"
     ).rstrip("/")
 
-    DATABASE_PATH: str = os.getenv("DATABASE_PATH", str(BASE_DIR / "data" / "invest_review.db"))
+    _default_db = "/tmp/invest_review.db" if os.getenv("VERCEL") else str(BASE_DIR / "data" / "invest_review.db")
+    DATABASE_PATH: str = os.getenv("DATABASE_PATH", _default_db)
 
 
 settings = Settings()
